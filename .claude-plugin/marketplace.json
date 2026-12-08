@@ -1,0 +1,12 @@
+{
+  "name": "agency-skills",
+  "description": "Skills for small marketing agencies",
+  "owner": { "name": "Vaibhav Sharma" },
+  "plugins": [
+    {
+      "name": "weekly-content",
+      "source": "./",
+      "description": "Turns a client brief into a week of social posts, a blog post and an email"
+    }
+  ]
+}

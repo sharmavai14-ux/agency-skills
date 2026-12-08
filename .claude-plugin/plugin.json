@@ -1,0 +1,7 @@
+{
+  "name": "weekly-content",
+  "version": "1.0.0",
+  "description": "Turns a client brief into a week of social posts, a blog post and an email",
+  "author": { "name": "Vaibhav Sharma" },
+  "license": "MIT"
+}
